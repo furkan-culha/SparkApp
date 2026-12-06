@@ -88,7 +88,7 @@ src/
 ### 1. Repoyu klonla
 
 ```bash
-git clone https://github.com/ualperen41/spark.git
+git clone https://github.com/furkan-culha/spark.git
 cd spark
 ```
 
